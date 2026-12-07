@@ -37,16 +37,16 @@
   <div class="callout-icon">🧠</div>
   <div>
     <div class="callout-title">Попробуй сам поотправлять запросы через консоль</div>
-    <p>Погоняй запрос POST <code>applicants</code> на <a href="https://hr.karofilm.ru/steps" target="_blank">сайт</a> из прошлого урока через консоль.</p>
+    <p>Погоняй запрос <code>POST /api/v1/orders</code> (создание заказа) на <a href="https://shawarma.threadqa.ru/" target="_blank">учебном стенде ShawarmaShop</a> из прошлого урока через консоль.</p>
   </div>
 </div>
 
 <div class="steps">
-  <div class="step"><div class="step-num">1</div><div class="step-text">Скопируй курл этого запроса как <strong>fetch</strong> (js скрипт)</div></div>
+  <div class="step"><div class="step-num">1</div><div class="step-text">Создай заказ через окно <strong>INSERT COIN</strong>, найди в Network запрос <code>orders</code> и скопируй его как <strong>Copy as fetch</strong> (js скрипт)</div></div>
   <div class="step"><div class="step-num">2</div><div class="step-text">Вставь скрипт в консоль</div></div>
-  <div class="step"><div class="step-num">3</div><div class="step-text">Подмени возраст на невалидный: напиши отрицательное значение</div></div>
-  <div class="step"><div class="step-num">4</div><div class="step-text">Отправь запрос</div></div>
-  <div class="step"><div class="step-num">5</div><div class="step-text">Подумай в чем по твоему заключается баг</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-text">В теле запроса подмени количество на невалидное: сначала отрицательное (<code>"qty":-1</code>), затем дробное (<code>"qty":1.5</code>)</div></div>
+  <div class="step"><div class="step-num">4</div><div class="step-text">Отправь оба запроса и посмотри в Network их статус и ответ</div></div>
+  <div class="step"><div class="step-num">5</div><div class="step-text">Сравни с контрактом в <a href="https://shawarma.threadqa.ru/swagger-ui/index.html" target="_blank">Swagger</a> (тип поля <code>qty</code>) и подумай, в чём по-твоему заключается баг. Загляни в созданный заказ на странице <strong>ORDERS</strong>: сколько штук и на какую сумму он оформлен?</div></div>
 </div>
 
 <h2 id="override"><span class="h2-icon" style="background:rgba(124,58,237,0.15)">🎭</span>Локальное изменение ответов, или Devtools Override</h2>
